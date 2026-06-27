@@ -1,0 +1,64 @@
+/* Убираем стандартные отступы у всей страницы */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    /* Светло-серый фон */
+    color: #333;
+}
+
+/* Шапка: выравниваем всё по центру */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    /* Градиентный фон */
+    color: white;
+}
+
+/* Аватар: делаем круглым */
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* Скругление 50% делает квадрат кругом */
+    border: 4px solid white;
+    object-fit: cover;
+    /* Чтобы фото не сжималось */
+}
+
+.job-title {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* Основной контент */
+main {
+    max-width: 600px;
+    /* Не даёт тексту растягиваться на широком экране */
+    margin: 30px auto;
+    /* Центрируем блок */
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px 25px;
+    border-radius: 10px;
+    /* Скруглённые углы */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    /* Лёгкая тень */
+}
+
+h2 {
+    color: #4a5568;
+}
+
+/* Подвал */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #a0aec0;
+    font-size: 0.9em;
+}
